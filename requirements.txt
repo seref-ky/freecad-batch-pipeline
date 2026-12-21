@@ -1,0 +1,8 @@
+# The two scripts run inside FreeCAD's own bundled Python (freecadcmd), so no pip packages are needed for them.
+# External tool (not installed by pip): FreeCAD 1.1.x (LGPL) - https://www.freecad.org/downloads.php
+#   Tested with FreeCAD 1.1.4 (Python 3.11 build), Windows. Use the `freecadcmd` executable from the bin/ folder.
+#
+# Optional, only if you also want renders / PDF reports like the sample (not part of this repo):
+# pyvista>=0.43
+# reportlab>=4.0
+# pymupdf>=1.24

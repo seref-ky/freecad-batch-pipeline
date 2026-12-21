@@ -1,0 +1,6 @@
+cikti/
+__pycache__/
+*.pyc
+.tmp/
+*.FCStd1
+*.FCBak
