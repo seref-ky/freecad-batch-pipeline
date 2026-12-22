@@ -4,3 +4,4 @@ __pycache__/
 .tmp/
 *.FCStd1
 *.FCBak
+.hypothesis/

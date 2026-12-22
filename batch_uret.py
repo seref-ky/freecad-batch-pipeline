@@ -49,6 +49,11 @@ def check_geometry(p):
         errs.append("diameters must satisfy bore < stub < hub < OD")
     if (p["stub_od"] - p["bore_id"]) / 2.0 <= p["bore_chamfer"]:
         errs.append("stub wall <= bore chamfer")
+    n = p["bolt_n"]
+    if n < 1:
+        errs.append("bolt count must be positive")
+    elif n > 1 and p["bcd"] * math.sin(math.pi / n) <= p["bolt_d"]:
+        errs.append("adjacent bolt holes touch or overlap")
     inner = p["bcd"] / 2.0 - p["bolt_d"] / 2.0
     if inner <= max(p["rf_od"] / 2.0, p["hub_od"] / 2.0 + p["fillet_r"]):
         errs.append("bolt hole overlaps raised face / hub fillet")
